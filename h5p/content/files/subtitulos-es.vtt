@@ -1,0 +1,107 @@
+WEBVTT
+
+00:00:00.900 --> 00:00:04.025
+Una máquina no aprende por arte de magia.
+
+00:00:04.475 --> 00:00:09.230
+Ajusta un modelo a partir de una señal que
+le indica hacia dónde mejorar.
+
+00:00:09.680 --> 00:00:13.600
+La pregunta clave es: ¿de dónde viene esa
+señal?
+
+00:00:15.850 --> 00:00:19.605
+Primer caso: aprendizaje supervisado.
+
+00:00:20.055 --> 00:00:24.920
+Cada ejemplo llega con su respuesta
+correcta, llamada etiqueta.
+
+00:00:25.370 --> 00:00:30.713
+El algoritmo compara su predicción con la
+etiqueta, mide el error y corrige la
+
+00:00:30.713 --> 00:00:31.330
+frontera.
+
+00:00:31.780 --> 00:00:36.315
+Cuando aparece un dato nuevo, ya puede
+predecir su clase.
+
+00:00:39.265 --> 00:00:43.975
+Ahora quitemos las etiquetas. Solo quedan
+los datos.
+
+00:00:44.425 --> 00:00:50.200
+En el aprendizaje no supervisado, el
+algoritmo busca estructura por su cuenta.
+
+00:00:50.650 --> 00:00:55.689
+Aquí, el método de k medias coloca tres
+centros, asigna cada punto al más
+
+00:00:55.689 --> 00:00:59.485
+cercano y mueve los centros hasta que
+dejan de cambiar.
+
+00:00:59.935 --> 00:01:06.233
+Obtiene grupos, pero no sabe cómo se
+llaman. Interpretarlos es tarea de una
+
+00:01:06.233 --> 00:01:06.905
+persona.
+
+00:01:09.855 --> 00:01:15.760
+Etiquetar cuesta tiempo y dinero. Por eso
+existen caminos intermedios.
+
+00:01:16.210 --> 00:01:21.883
+El aprendizaje semisupervisado combina
+unas pocas etiquetas con muchos datos sin
+
+00:01:21.883 --> 00:01:27.485
+etiquetar. En este ejemplo, las etiquetas
+se propagan hacia los puntos vecinos.
+
+00:01:27.935 --> 00:01:33.510
+El autosupervisado fabrica sus propias
+etiquetas: oculta una parte del dato y
+
+00:01:33.510 --> 00:01:35.030
+aprende a predecirla.
+
+00:01:35.480 --> 00:01:38.940
+Así se preentrenan muchos modelos de
+lenguaje.
+
+00:01:41.890 --> 00:01:48.127
+Por último, el aprendizaje por refuerzo.
+Aquí no hay ejemplos resueltos: hay un
+
+00:01:48.127 --> 00:01:50.575
+agente que actúa en un entorno.
+
+00:01:51.025 --> 00:01:55.250
+Cada acción puede traer una recompensa o
+una penalización.
+
+00:01:55.700 --> 00:02:01.400
+Tras muchos intentos, el agente descubre
+la ruta que acumula más recompensa.
+
+00:02:04.350 --> 00:02:09.950
+Entonces, ante un problema nuevo,
+pregúntate de dónde viene la señal.
+
+00:02:10.400 --> 00:02:15.776
+Puede venir de las etiquetas, de la
+estructura de los datos, de unas pocas
+
+00:02:15.776 --> 00:02:19.190
+etiquetas, del propio dato o de una
+recompensa.
+
+00:02:19.640 --> 00:02:24.335
+Esa respuesta te orienta hacia el tipo de
+aprendizaje que necesitas.

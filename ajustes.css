@@ -1,0 +1,3 @@
+/* Ajustes de lectura para la versión web; el archivo .h5p funciona sin ellos. */
+.h5p-column-content>.questionset{padding:1em}
+.questionset .h5p-question-introduction,.questionset .h5p-question-introduction p{line-height:1.45}

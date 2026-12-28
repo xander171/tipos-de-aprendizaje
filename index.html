@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>¿Quién le enseña a la máquina? Tipos de aprendizaje automático</title>
+<meta name="description" content="Recurso H5P interactivo sobre los tipos de aprendizaje automático para la asignatura Base de Conocimiento.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%2312213A'/><circle cx='10' cy='11' r='4' fill='%235AB0FF'/><path d='M22 7l5 8H17z' fill='%23FFB454'/><rect x='12' y='19' width='8' height='8' fill='%2357D6A0'/></svg>">
+<style>
+:root{color-scheme:light}
+*{box-sizing:border-box}
+body{margin:0;background:#E9EEF6;color:#12213A;font:16px/1.5 "Segoe UI",system-ui,sans-serif}
+main{max-width:1180px;margin:0 auto;padding:16px}
+#h5p{background:#fff;min-height:60vh}
+#h5p iframe{display:block;width:100%;border:0}
+.aviso{padding:32px;text-align:center}
+footer{max-width:1180px;margin:0 auto;padding:0 16px 24px;font-size:15px}
+a{color:#1D5FA8}
+@media(max-width:600px){main{padding:0}footer{padding:16px}}
+</style>
+</head>
+<body>
+<main><div id="h5p"><p class="aviso" id="aviso" role="status">Cargando el recurso interactivo…</p></div>
+<noscript><p class="aviso">Este recurso necesita JavaScript. Actívalo en el navegador y recarga la página.</p></noscript></main>
+<footer><a href="tipos-de-aprendizaje.h5p" download>Descargar el archivo .h5p reutilizable</a></footer>
+<script src="reproductor/main.bundle.js"></script>
+<script>
+(function(){
+  var base=new URL('.',location.href).href.replace(/\/$/,''),aviso=document.getElementById('aviso');
+  new H5PStandalone.H5P(document.getElementById('h5p'),{h5pJsonPath:base+'/h5p',frameJs:base+'/reproductor/frame.bundle.js',frameCss:base+'/reproductor/styles/h5p.css',customCss:base+'/ajustes.css',metadata:{title:'¿Quién le enseña a la máquina? Tipos de aprendizaje automático',defaultLanguage:'es',license:'U'},frame:false,copyright:false,export:false,icon:false,fullScreen:true})
+  .then(function(){aviso.remove()})
+  .catch(function(e){aviso.textContent='No se pudo cargar el recurso. Revisa tu conexión y recarga la página.';console.error(e)});
+})();
+</script>
+</body>
+</html>
